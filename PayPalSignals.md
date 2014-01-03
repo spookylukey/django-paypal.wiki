@@ -7,4 +7,6 @@ I want to address these in future versions. I would like to remove 'payment_was_
 
 We need a deprecation path so that if 'payment_was_successful' has any subscribers, a warning will be issued.
 
+Another requirement is that if future versions add additional signals, the behaviour won't keep changing for people using the code. For example, if we add a 'payment_was_denied' signal which is mutually exclusive to 'payment_was_successful', then any code that subscribed to 'payment_was_successful' and checked the 'payment_status' will stop working when they upgrade. Instead, we want to do something like 'payment_notification' (which fires on all valid IPNs), and, on top of that, 'payment_was_confirmed', 'payment_was_denied' etc. which checks specific values of 'payment_status'.
+
 Please edit this page with more ideas.

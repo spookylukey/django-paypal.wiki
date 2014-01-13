@@ -9,4 +9,6 @@ We need a deprecation path so that if 'payment_was_successful' has any subscribe
 
 Another requirement is that if future versions add additional signals, the behaviour won't keep changing for people using the code. For example, if we add a 'payment_was_denied' signal which is mutually exclusive to 'payment_was_successful', then any code that subscribed to 'payment_was_successful' and checked the 'payment_status' will stop working when they upgrade. Instead, we want to do something like 'payment_notification' (which fires on all valid IPNs), and, on top of that, 'payment_was_confirmed', 'payment_was_denied' etc. which checks specific values of 'payment_status'.
 
+It might be a good idea to have a strong convention regarding signal names to make it clear which are the 'parent' signals. e.g. 'payment_notification' and 'payment_notification_confirmed' would indicate that the second is a subset of the first. This will result in longer and possibly more awkward names, but would increase clarity.
+
 Please edit this page with more ideas.

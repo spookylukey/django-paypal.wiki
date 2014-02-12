@@ -12,3 +12,7 @@ Another requirement is that if future versions add additional signals, the behav
 It might be a good idea to have a strong convention regarding signal names to make it clear which are the 'parent' signals. e.g. 'payment_notification' and 'payment_notification_confirmed' would indicate that the second is a subset of the first. This will result in longer and possibly more awkward names, but would increase clarity.
 
 Please edit this page with more ideas.
+
+See comments here:
+
+https://github.com/spookylukey/django-paypal/pull/3#issuecomment-32271483

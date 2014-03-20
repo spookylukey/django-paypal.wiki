@@ -16,3 +16,7 @@ Please edit this page with more ideas.
 See comments here:
 
 https://github.com/spookylukey/django-paypal/pull/3#issuecomment-32271483
+
+See also:
+
+https://github.com/spookylukey/django-paypal/issues/18
